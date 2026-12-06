@@ -26,8 +26,6 @@
 | 🖼️ Projeto | 📖 Sobre | 🚀 Stack | 🌐 Link |
 | :---: | :--- | :---: | :---: |
 | **AZARII** | **Azarii Loads**<br>Site desenvolvido para distribuição de downloads com foco em usabilidade. | HTML • CSS • JavaScript | [🔗 Abrir Projeto](https://github.com/antoonyz) |
-| :---: | :--- | :---: | :---: |
-| **AZARII** | **Azarii Loads**<br>Site desenvolvido para distribuição de downloads com foco em usabilidade. | HTML • CSS • JavaScript | [🔗 Abrir Projeto](https://github.com/antoonyz) |
 | **ANTOONYHUB** | **AntoonyHub**<br>Aplicativo mobile pessoal desenvolvido para centralizar ferramentas, utilitários e estudos. | React Native • Expo • JavaScript | [🔗 Abrir Projeto](https://github.com/antoonyz/meu-app-pessoal) |
 
 <!-- Onda animada no rodapé -->
