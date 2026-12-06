@@ -7,9 +7,9 @@
 
 ---
 
-📒 Estou em início de carreira, sou estudante de **Ciência da Computação** e pretendo me tornar **Fullstack**. Possuo conhecimentos em hardware, com interesse em atuar na área de Tecnologia da Informação. Buscando oportunidades de estágio para desenvolver minhas habilidades na prática e contribuir com soluções eficientes.
-
-💻 Desenvolvedor Front-End & Mobile
+<div align="center">
+  <img src="./sobre.svg" alt="Sobre Carlos Antônio" width="100%" />
+</div>
 
 ---
 
