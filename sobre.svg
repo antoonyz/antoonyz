@@ -1,3 +1,92 @@
-<div align="center">
-  <img src="./sobre.svg" alt="Sobre Carlos Antônio" width="100%" />
-</div>
+<svg width="850" height="330" viewBox="0 0 850 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
+    .corner { stroke: #388bfd; stroke-width: 2; fill: none; }
+    .title { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 15px; font-weight: 700; fill: #f0f6fc; letter-spacing: 1px; }
+    .badge { font-family: monospace; font-size: 11px; font-weight: 700; fill: #d29922; }
+    .sub-tag { font-family: monospace; font-size: 11px; fill: #6e7681; }
+    .bio { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 13.5px; fill: #c9d1d9; }
+    .key { font-family: monospace; font-size: 12px; font-weight: 700; fill: #8b949e; letter-spacing: 1px; }
+    .val { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 13px; fill: #e6edf3; }
+    .val-bold { font-weight: 700; fill: #ffffff; }
+    .divider { stroke: #21262d; stroke-width: 1; }
+
+    @keyframes scan {
+      0% { transform: translateY(48px); opacity: 0.2; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translateY(312px); opacity: 0.2; }
+    }
+
+    .scanner-group {
+      animation: scan 4s ease-in-out infinite alternate;
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0" />
+      <stop offset="100%" stop-color="#388bfd" stop-opacity="0.14" />
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="328" rx="8" class="bg" />
+
+  
+  <path d="M 1 16 L 1 8 Q 1 1 8 1 L 16 1" class="corner" />
+  <path d="M 834 1 L 842 1 Q 849 1 849 8 L 849 16" class="corner" />
+  <path d="M 1 314 L 1 322 Q 1 329 8 329 L 16 329" class="corner" />
+  <path d="M 834 329 L 842 329 Q 849 329 849 322 L 849 314" class="corner" />
+
+  
+  <text x="24" y="30" class="badge">01</text>
+  <text x="52" y="30" class="title">SOBRE</text>
+  <text x="826" y="30" text-anchor="end" class="sub-tag">PERFIL.INFO</text>
+  <line x1="1" y1="44" x2="849" y2="44" class="divider" />
+
+  
+  <text x="24" y="72" class="bio">Estudante de <tspan class="val-bold">Ciência da Computação</tspan> em início de carreira, focado em me tornar desenvolvedor <tspan class="val-bold">Fullstack</tspan>.</text>
+  <text x="24" y="92" class="bio">Tenho base sólida em <tspan class="val-bold">hardware</tspan> e desenvolvimento web/mobile, construindo aplicações práticas</text>
+  <text x="24" y="112" class="bio">para resolver problemas reais e evoluir como programador.</text>
+
+  <line x1="24" y1="130" x2="826" y2="130" class="divider" />
+
+  
+  <circle cx="30" cy="154" r="3.5" fill="#e3b341" />
+  <text x="44" y="158" class="key">STATUS</text>
+  <text x="190" y="158" class="val">Cursando <tspan class="val-bold">Ciência da Computação</tspan> — Salvador, BA</text>
+  <line x1="24" y1="170" x2="826" y2="170" class="divider" />
+
+  <circle cx="30" cy="190" r="3.5" fill="#58a6ff" />
+  <text x="44" y="194" class="key">PROJETO</text>
+  <text x="190" y="194" class="val">Desenvolvendo o <tspan class="val-bold">AntoonyHub</tspan> (app mobile pessoal) e sistemas em <tspan class="val-bold">C</tspan></text>
+  <line x1="24" y1="206" x2="826" y2="206" class="divider" />
+
+  <circle cx="30" cy="226" r="3.5" fill="#bc8cff" />
+  <text x="44" y="230" class="key">STACK</text>
+  <text x="190" y="230" class="val">HTML • CSS • JavaScript • React Native (Expo) • Linguagem C</text>
+  <line x1="24" y1="242" x2="826" y2="242" class="divider" />
+
+  <circle cx="30" cy="262" r="3.5" fill="#f0883e" />
+  <text x="44" y="266" class="key">EM TREINO</text>
+  <text x="190" y="266" class="val">Estruturas de dados em C, lógica de programação e arquitetura Fullstack</text>
+  <line x1="24" y1="278" x2="826" y2="278" class="divider" />
+
+  <circle cx="30" cy="298" r="3.5" fill="#3fb950" />
+  <text x="44" y="302" class="key">ABERTO A</text>
+  <text x="190" y="302" class="val">Oportunidades de <tspan class="val-bold">estágio em TI / Desenvolvimento</tspan> e projetos colaborativos</text>
+
+  
+  <g class="scanner-group">
+    <rect x="2" y="-22" width="846" height="22" fill="url(#beamGrad)" />
+    <line x1="2" y1="0" x2="848" y2="0" stroke="#58a6ff" stroke-width="2" filter="url(#glow)" />
+  </g>
+</svg>
