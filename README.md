@@ -7,21 +7,13 @@
 
 ---
 
-### `01` // SOBRE
+📒 Estou em início de carreira, sou estudante de **Ciência da Computação** e pretendo me tornar **Fullstack**. Possuo conhecimentos em hardware, com interesse em atuar na área de Tecnologia da Informação. Buscando oportunidades de estágio para desenvolver minhas habilidades na prática e contribuir com soluções eficientes.
 
-Estudante de **Ciência da Computação** em início de carreira, focado em me tornar desenvolvedor **Fullstack**. Tenho base sólida em **hardware** e desenvolvimento web/mobile, construindo aplicações práticas para resolver problemas reais e evoluir como programador.
-
-| | |
-| :--- | :--- |
-| 🟡 **`STATUS`** | Cursando **Ciência da Computação** — Salvador, BA |
-| 🔵 **`PROJETO`** | Desenvolvendo o **AntoonyHub** (app mobile pessoal) e sistemas em **C** |
-| 🟣 **`STACK`** | HTML • CSS • JavaScript • React Native (Expo) • Linguagem C |
-| 🟠 **`EM TREINO`** | Estruturas de dados em C, lógica de programação e arquitetura Fullstack |
-| 🟢 **`ABERTO A`** | Oportunidades de **estágio em TI / Desenvolvimento** e projetos colaborativos |
+💻 Desenvolvedor Front-End & Mobile
 
 ---
 
-### `02` // TECNOLOGIAS & FERRAMENTAS
+### 🚀 Tecnologias & Ferramentas
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=c,html,css,js,react,git,github,vscode&theme=dark" alt="Tecnologias" />
@@ -29,7 +21,7 @@ Estudante de **Ciência da Computação** em início de carreira, focado em me t
 
 ---
 
-### `03` // ESTATÍSTICAS NO GITHUB
+### 📊 Estatísticas no GitHub
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=antoonyz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
@@ -38,7 +30,7 @@ Estudante de **Ciência da Computação** em início de carreira, focado em me t
 
 ---
 
-### `04` // PROJETOS EM DESTAQUE
+### 🚀 Projetos em destaque
 
 | 🖼️ Projeto | 📖 Sobre | 🚀 Stack | 🌐 Link |
 | :---: | :--- | :---: | :---: |
