@@ -1,7 +1,7 @@
 <!-- Banner animado estilo terminal (Typing SVG) -->
 <div align="center">
-  <img src="./banner.png" alt="Banner Carlos Antônio" width="100%" />
-</div>font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Carlos+Ant%C3%B4nio+!+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+Front-End+%26+Mobile;Apaixonado+por+C%2C+Web+e+Hardware" alt="Typing SVG" />
+  <img src="./banner.png" alt="Banner Carlos Antônio" width="100%" /> </div>
+font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Carlos+Ant%C3%B4nio+!+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+Front-End+%26+Mobile;Apaixonado+por+C%2C+Web+e+Hardware" alt="Typing SVG" />
   </a>
 </div>
 
