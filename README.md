@@ -1,6 +1,6 @@
 <!-- Banner Principal -->
 <div align="center">
-  <img src="./banner.png" alt="Banner Carlos Antônio" width="100%" />
+  <img src="./banner.jpeg" alt="Banner Carlos Antônio" width="100%" />
 </div>
 
 ---
